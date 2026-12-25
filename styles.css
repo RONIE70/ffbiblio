@@ -1284,3 +1284,26 @@ img {
         gap: 16px;
     }
 }
+
+/* Oculta el menú móvil en escritorio */
+.mobile-menu {
+    display: none;
+}
+
+/* Solo en celular se muestra cuando está activo */
+@media (max-width: 768px) {
+    .mobile-menu.active {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        background-color: #1c1c1c;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .mobile-menu a {
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 700;
+    }
+}
