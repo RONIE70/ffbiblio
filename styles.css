@@ -1206,3 +1206,57 @@ img {
         color: #add8e6;
     }
 }
+/* ============================================
+   FIX DEFINITIVO MOBILE (ANCHO Y MENÚ NEGRO)
+   ============================================ */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    /* Fuerza a ocultar el menú negro horizontal en celu */
+    nav#main-menu,
+    .styled__Menu-sc-xdixc-0,
+    .styled__Menu-sc-xdixc-0.dlXIww {
+        display: none !important;
+    }
+
+    /* Muestra solo el botón hamburguesa */
+    .mobile-burger {
+        display: flex !important;
+        margin-left: auto;
+    }
+
+    /* Asegura que el hero y las secciones ocupen el 100% sin borde blanco */
+    #section_presentation,
+    .styled__Header-sc-1p531bp-0,
+    .styled__Container-sc-1js1vjm-0,
+    .styled__Content-sc-1js1vjm-1 {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    /* Ajusta el título grande para que no empuje el ancho */
+    #section_presentation h1,
+    .styled__Text-sc-1qhsl9u-0.eMXyQO {
+        font-size: 28px !important;
+        line-height: 1.15 !important;
+        word-wrap: break-word;
+    }
+
+    #section_presentation img {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
