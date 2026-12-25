@@ -18,52 +18,6 @@
 
      
 </head>
-<div id="loginModal" class="modal-overlay">
-    <div class="modal-content">
-        <span class="close-modal" onclick="closeLogin()">&times;</span>
-        
-        <div class="auth-tabs">
-            <div id="tab-login" class="auth-tab active" onclick="showAuthSection('login')">INICIAR SESIÓN</div>
-            <div id="tab-register" class="auth-tab" onclick="showAuthSection('register')">CREAR CUENTA</div>
-        </div>
-
-        <div id="section-login" class="auth-section active">
-            <p style="text-align: center; color: #666; font-size: 14px; margin-bottom: 20px;">Bienvenido a B.P.N.A.</p>
-            <form>
-                <label for="emaillog" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CORREO ELECTRÓNICO</label>
-                <input id="emaillog" type="email" class="auth-input" placeholder="ejemplo@correo.com" autocomplete="email" required>
-                
-                <label for="passwordlog" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CONTRASEÑA</label>
-                <input id="passwordlog" type="password" class="auth-input" placeholder="••••••••"  autocomplete="new-password" required>
-                
-                <button type="submit" class="btn-auth-full">ENTRAR</button>
-            </form>
-        </div>
-
-        <div id="section-register" class="auth-section">
-            <p style="text-align: center; color: #666; font-size: 14px; margin-bottom: 20px;">Únete a nuestra comunidad.</p>
-            <form>
-                <label for="namereg" style="font-weight: 700; font-size: 12px; margin-left: 15px;">NOMBRE COMPLETO</label>
-                <input id="namereg" type="text" class="auth-input" placeholder="Tu nombre..." autocomplete="name" required>
-
-                <label for="emailreg" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CORREO ELECTRÓNICO</label>
-                <input id="emailreg"  type="email" class="auth-input" placeholder="ejemplo@correo.com" autocomplete="email" required>
-                
-                <label for="passwordreg" tyle="font-weight: 700; font-size: 12px; margin-left: 15px;">CONTRASEÑA</label>
-                <input id="passwordreg" type="password" class="auth-input" placeholder="Crear contraseña" autocomplete="new-password" required>
-                
-                <button type="submit" class="btn-auth-full">REGISTRARME</button>
-            </form>
-        </div>
-
-        <div class="auth-divider" style="margin: 20px 0; text-align: center; color: #ccc; font-size: 12px;"> O CONTINUAR CON </div>
-
-        <button class="btn-google" style="width:100%; border-radius:50px; padding:12px; border:1px solid #ddd; background:white; display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; font-weight:600; font-family:'Montserrat';">
-            <img src="https://images.icon-icons.com/2699/PNG/512/google_tile_logo_icon_170069.png" width="20">
-            Google
-        </button>
-    </div>
-</div>
 
 <body>
     
@@ -348,8 +302,6 @@
                     </div>
                 </div>
             </div>
-
-            ```
 
             <div id="section_library">
                 <div class="styled__Wrapper-sc-3rsdx-0 fIPzqG">
@@ -732,5 +684,52 @@
     </div>
     
 </body>
+
+<div id="loginModal" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeLogin()">&times;</span>
+        
+        <div class="auth-tabs">
+            <div id="tab-login" class="auth-tab active" onclick="showAuthSection('login')">INICIAR SESIÓN</div>
+            <div id="tab-register" class="auth-tab" onclick="showAuthSection('register')">CREAR CUENTA</div>
+        </div>
+
+        <div id="section-login" class="auth-section active">
+            <p style="text-align: center; color: #666; font-size: 14px; margin-bottom: 20px;">Bienvenido a B.P.N.A.</p>
+            <form>
+                <label for="emaillog" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CORREO ELECTRÓNICO</label>
+                <input id="emaillog" type="email" class="auth-input" placeholder="ejemplo@correo.com" autocomplete="email" required>
+                
+                <label for="passwordlog" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CONTRASEÑA</label>
+                <input id="passwordlog" type="password" class="auth-input" placeholder="••••••••"  autocomplete="new-password" required>
+                
+                <button type="submit" class="btn-auth-full">ENTRAR</button>
+            </form>
+        </div>
+
+        <div id="section-register" class="auth-section">
+            <p style="text-align: center; color: #666; font-size: 14px; margin-bottom: 20px;">Únete a nuestra comunidad.</p>
+            <form>
+                <label for="namereg" style="font-weight: 700; font-size: 12px; margin-left: 15px;">NOMBRE COMPLETO</label>
+                <input id="namereg" type="text" class="auth-input" placeholder="Tu nombre..." autocomplete="name" required>
+
+                <label for="emailreg" style="font-weight: 700; font-size: 12px; margin-left: 15px;">CORREO ELECTRÓNICO</label>
+                <input id="emailreg"  type="email" class="auth-input" placeholder="ejemplo@correo.com" autocomplete="email" required>
+                
+                <label for="passwordreg" tyle="font-weight: 700; font-size: 12px; margin-left: 15px;">CONTRASEÑA</label>
+                <input id="passwordreg" type="password" class="auth-input" placeholder="Crear contraseña" autocomplete="new-password" required>
+                
+                <button type="submit" class="btn-auth-full">REGISTRARME</button>
+            </form>
+        </div>
+
+        <div class="auth-divider" style="margin: 20px 0; text-align: center; color: #ccc; font-size: 12px;"> O CONTINUAR CON </div>
+
+        <button class="btn-google" style="width:100%; border-radius:50px; padding:12px; border:1px solid #ddd; background:white; display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; font-weight:600; font-family:'Montserrat';">
+            <img src="https://images.icon-icons.com/2699/PNG/512/google_tile_logo_icon_170069.png" width="20">
+            Google
+        </button>
+    </div>
+</div>
 </html>
 

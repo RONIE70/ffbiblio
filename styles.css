@@ -15,100 +15,61 @@
             --color-dark-background: #1c1c1c; /* Fondo Navbar Oscuro (Casi negro) */
         }
 
-        /* AJUSTE UNIVERSAL PARA COLUMNAS EN MÓVIL */
+/* AJUSTE UNIVERSAL PARA COLUMNAS EN MÓVIL */
 @media (max-width: 768px) {
-    /* Fuerza a que cualquier div que use grid-template-columns pase a 1 columna */
     [style*="grid-template-columns"] {
         grid-template-columns: 1fr !important;
         gap: 20px !important;
     }
 
-    /* ===== AJUSTES GENERALES MOBILE ===== */
-@media (max-width: 768px) {
+    #section_presentation .styled__Content-sc-1js1vjm-1 {
+        text-align: center;
+    }
 
-  /* HERO */
-  #section_presentation .styled__Content-sc-1js1vjm-1 {
-    text-align: center;
-  }
+    #section_presentation img {
+        margin: 0 auto 16px !important;
+    }
 
-  #section_presentation img {
-    margin: 0 auto 16px !important;
-  }
+    #section_presentation h1,
+    #section_presentation h3,
+    #section_presentation p {
+        text-align: center !important;
+    }
 
-  #section_presentation h1,
-  #section_presentation h3,
-  #section_presentation p {
-    text-align: center !important;
-  }
+    #section_presentation button {
+        margin: 0 auto;
+    }
 
-  #section_presentation button {
-    margin: 0 auto;
-  }
+    .hero-grid,
+    .styled__Layout-sc-1wxkjhz-1 {
+        grid-template-columns: 1fr !important;
+        justify-items: center;
+    }
 
-  /* GRILLAS A COLUMNA */
-  .hero-grid,
-  .styled__Layout-sc-1wxkjhz-1 {
-    grid-template-columns: 1fr !important;
-    justify-items: center;
-  }
-}
+    section, .container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
 
+    h1, h2, h3, p {
+        text-align: center;
+    }
 
-@media (max-width: 768px) {
-  section, .container {
-    padding-left: 16px !important;
-    padding-right: 16px !important;
-  }
-
-  h1, h2, h3, p {
-    text-align: center;
-  }
-}
-
-
-    /* Específico para Sponsors [cite: 242-245] */
     .sponsors-grid {
-        grid-template-columns: repeat(2, 1fr) !important; /* 2 filas de logos en móvil */
+        grid-template-columns: repeat(2, 1fr) !important;
         gap: 1.5rem !important;
     }
 
-    /* Específico para la sección de Referencias [cite: 507, 553] */
     div[style*="display: flex; gap: 2rem;"] {
         flex-direction: column !important;
     }
 
-    /* Específico para el Contacto e Inscripción  */
     #contact_container_grid > div > div > div,
     #section_inscription form {
         grid-template-columns: 1fr !important;
     }
 }
 
-/* COMPORTAMIENTO DEL MENÚ EN MÓVIL [cite: 98-112] */
-@media (max-width: 1024px) {
-    /* Ocultamos el menú por defecto */
-    .styled__Menu-sc-xdixc-0 {
-        display: none; 
-        position: absolute;
-        top: 100%; /* Aparece debajo del header [cite: 102] */
-        left: 0;
-        right: 0;
-        background: #1c1c1c; /* Fondo oscuro [cite: 105] */
-        flex-direction: column !important; /* Lista vertical [cite: 106] */
-        padding: 20px;
-        z-index: 1000;
-    }
-
-    /* Mostramos el menú cuando se hace clic (clase active) [cite: 110-112] */
-    .styled__Menu-sc-xdixc-0.active {
-        display: flex !important;
-    }
-
-    /* El botón hamburguesa se hace visible [cite: 113-116] */
-    .styled__Hamburguer-sc-1p531bp-3 {
-        display: flex !important;
-    }
-}
 
         /* APLICACIÓN GLOBAL DE FUENTE Y ESTILO DE TEXTO */
         body {
@@ -1158,152 +1119,90 @@ img {
     }
 }
 /* ============================================
-   HEADER / NAVBAR B.P.N.A.
+   MENÚ DESKTOP / HAMBURGUESA / MÓVIL (FIX FINAL)
    ============================================ */
-.bpna-header {
-    position: sticky;
-    top: 0;
+.styled__Header-sc-1p531bp-0.cjbqjg {
+    position: relative;
     z-index: 1000;
-    background-color: #1c1c1c;
-    border-bottom: 4px solid #1e90ff;
-    font-family: 'Montserrat', sans-serif;
-}
-
-.bpna-header-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 12px 24px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
+    padding: 10px 20px;
 }
 
-.bpna-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: #ffffff;
-}
-
-.bpna-brand img {
-    width: 44px;
-    height: 44px;
-    object-fit: contain;
-}
-
-.bpna-brand span {
-    font-weight: 800;
-    font-size: 1.15rem;
-    letter-spacing: 0.5px;
-}
-
-.bpna-nav-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.bpna-nav-list a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    padding: 8px 4px;
-    transition: color 0.25s ease;
-}
-
-.bpna-nav-list a:hover {
-    color: #add8e6;
-}
-
-.bpna-btn-login {
-    background-color: #1e90ff;
-    color: #ffffff;
-    border: none;
-    border-radius: 50px;
-    padding: 10px 22px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.25s ease, transform 0.2s ease;
-}
-
-.bpna-btn-login:hover {
-    background-color: #0056b3;
-    transform: translateY(-2px);
-}
-
-/* Botón hamburguesa */
-.mobile-burger {
-    display: none;
-    flex-direction: column;
-    gap: 5px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 6px;
-}
-
-.mobile-burger span {
-    width: 26px;
-    height: 3px;
-    background-color: #ffffff;
-    border-radius: 2px;
-    transition: all 0.3s ease;
-}
-
-/* Responsive móvil */
-@media (max-width: 768px) {
-    .mobile-burger {
-        display: flex;
-    }
-
-    .bpna-nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background-color: #1c1c1c;
-        border-bottom: 4px solid #1e90ff;
-        padding: 20px;
-    }
-
-    .bpna-nav.active {
-        display: block;
-    }
-
-    .bpna-nav-list {
-        flex-direction: column;
-        gap: 16px;
-    }
-}
-
-/* Oculta el menú móvil en escritorio */
+.mobile-burger,
 .mobile-menu {
     display: none;
 }
 
-/* Solo en celular se muestra cuando está activo */
+.mobile-burger {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 34px;
+    height: 34px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1200;
+}
+
+.mobile-burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Animación a "X" cuando está abierto */
+.mobile-burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.mobile-burger.active span:nth-child(2) {
+    opacity: 0;
+}
+.mobile-burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
 @media (max-width: 768px) {
+    /* Oculta menú de botones píldora en celular */
+    .styled__Menu-sc-xdixc-0.dlXIww,
+    #main-menu {
+        display: none !important;
+    }
+
+    /* Muestra las 3 rayitas en celular */
+    .mobile-burger {
+        display: flex !important;
+        margin-left: auto;
+    }
+
+    /* Overlay del menú móvil cuando está activo */
     .mobile-menu.active {
-        display: flex;
+        display: flex !important;
         flex-direction: column;
-        gap: 16px;
-        background-color: #1c1c1c;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(18, 18, 18, 0.98);
+        z-index: 1100;
         padding: 20px;
-        text-align: center;
     }
 
     .mobile-menu a {
         color: #ffffff;
         text-decoration: none;
-        font-weight: 700;
+        font-size: 20px;
+        font-weight: 800;
+        letter-spacing: 1px;
+    }
+
+    .mobile-menu a:hover {
+        color: #add8e6;
     }
 }
