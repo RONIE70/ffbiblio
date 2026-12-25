@@ -67,62 +67,38 @@
 
 <body>
     
-        <header class="styled__Header-sc-1p531bp-0 cjbqjg">
-                        
-                        <nav class="styled__Menu-sc-xdixc-0 dlXIww" id="main-menu">
+       <header class="bpna-header">
+    <div class="bpna-header-container">
+        <!-- Escudo + Marca a la izquierda -->
+        <a href="#section_presentation" class="bpna-brand">
+            <img src="./img/biblioteca.png" alt="Logo B.P.N.A.">
+            <span>B.P.N.A.</span>
+        </a>
 
-                            
-                        
-                            <div class="styled__MenuItem-sc-12nlkq4-1 ivyAaL">
-                                <a class="styled__AStyled-sc-efe4a7-0 fXWfAH" href="#section_marketing">
-                                    <div class="styled__MenuComponent-sc-1arhukx-0 eGyfyU">
-                                        <span class="styled__Text-sc-1qhsl9u-0 bmeWEU">SPONSOR</span>
-                                    </div>
-                                </a>
-                            </div>
+        <!-- Menú de navegación -->
+        <nav class="bpna-nav" id="main-menu" aria-label="Navegación principal">
+            <ul class="bpna-nav-list">
+                <li><a href="#section_marketing">SPONSOR</a></li>
+                <li><a href="#section_activities_list">ACTIVIDADES</a></li>
+                <li><a href="#section_library">ALQUILERES</a></li>
+                <li><a href="#contact_container_grid">CONTACTO</a></li>
+                <li>
+                    <button type="button" class="bpna-btn-login" onclick="openLogin()">
+                        INGRESAR
+                    </button>
+                </li>
+            </ul>
+        </nav>
 
-                            <div class="styled__MenuItem-sc-12nlkq4-1 ivyAaL">
-                                <a class="styled__AStyled-sc-efe4a7-0 fXWfAH" href="#section_activities_list">
-                                    <div class="styled__MenuComponent-sc-1arhukx-0 eGyfyU">
-                                        <span class="styled__Text-sc-1qhsl9u-0 bmeWEU">ACTIVIDADES</span>
-                                    </div>
-                                </a>
-                            </div>
-                            
-                            <div class="styled__MenuItem-sc-12nlkq4-1 ivyAaL">
-                                <a class="styled__AStyled-sc-efe4a7-0 fXWfAH" href="#section_library">
-                                    <div class="styled__MenuComponent-sc-1arhukx-0 eGyfyU">
-                                        <span class="styled__Text-sc-1qhsl9u-0 bmeWEU">ALQUILERES</span>
-                                    </div>
-                                </a>
-                            </div>
-                            
-                            <div class="styled__MenuItem-sc-12nlkq4-1 ivyAaL">
-                                <a class="styled__AStyled-sc-efe4a7-0 fXWfAH" href="#contact_container_grid">
-                                    <div class="styled__MenuComponent-sc-1arhukx-0 eGyfyU">
-                                        <span class="styled__Text-sc-1qhsl9u-0 bmeWEU">CONTACTO</span>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="styled__MenuItem-sc-12nlkq4-1 ivyAaL">
-                                <a class="styled__AStyled-sc-efe4a7-0 fXWfAH" href="javascript:void(0)" onclick="openLogin()">
-                                    <div class="styled__MenuComponent-sc-1arhukx-0 eGyfyU">
-                                        <span class="styled__Text-sc-1qhsl9u-0 bmeWEU">INGRESAR</span>
-                                    </div>
-                                </a>
-                            </div>
+        <!-- Botón hamburguesa (solo móvil) -->
+        <button type="button" class="mobile-burger" id="mobile-burger" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
 
-                        </nav>
-
-                        <!-- BOTÓN HAMBURGUESA (SOLO MOBILE) -->
-                        <div class="mobile-burger" id="mobile-burger">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-
-           
-        </header>
                             <!-- MENÚ MOBILE OVERLAY -->
                         <nav class="mobile-menu" id="mobile-menu">
 
