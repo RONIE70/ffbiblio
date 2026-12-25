@@ -81,6 +81,229 @@
     text-align: center;
   }
 }
+/* ============================================
+   PASO 1: NAVBAR + HERO (INSPIRADO EN CLUB)
+   ============================================ */
+.bpna-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #121212;
+    border-bottom: 3px solid #1e90ff;
+    padding: 0 24px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.bpna-navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bpna-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.bpna-brand img {
+    height: 48px;
+    width: auto;
+}
+
+.bpna-brand span {
+    font-weight: 900;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.bpna-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.bpna-nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.bpna-nav-links a:hover {
+    color: #add8e6;
+}
+
+.bpna-nav-cta {
+    background-color: #007bff;
+    color: #ffffff !important;
+    padding: 10px 22px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.bpna-nav-cta:hover {
+    background-color: #1e90ff;
+    transform: translateY(-2px);
+}
+
+/* Botón hamburguesa móvil */
+.bpna-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* HERO CON FOTO FIJA */
+.bpna-hero {
+    position: relative;
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(
+        90deg,
+        rgba(12, 18, 30, 0.92) 0%,
+        rgba(0, 86, 179, 0.55) 55%,
+        rgba(18, 18, 18, 0.65) 100%
+    ),
+    url('./img/hero-bpna.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    padding: 60px 24px;
+}
+
+.bpna-hero-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.bpna-hero-tag {
+    display: inline-block;
+    color: #add8e6;
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.bpna-hero-title {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.08;
+    text-transform: uppercase;
+    margin: 0 0 18px 0;
+    max-width: 750px;
+}
+
+.bpna-hero-subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #e6f0fa;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 0 32px 0;
+}
+
+.bpna-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.bpna-btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.bpna-btn-primary:hover {
+    background-color: #1e90ff;
+    transform: translateY(-2px);
+}
+
+.bpna-btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #add8e6;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.bpna-btn-secondary:hover {
+    background-color: rgba(173, 216, 230, 0.15);
+}
+
+/* ADAPTACIÓN MÓVIL */
+@media (max-width: 768px) {
+    .bpna-menu-toggle {
+        display: block;
+    }
+
+    .bpna-nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background-color: #121212;
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 3px solid #1e90ff;
+    }
+
+    .bpna-nav-links.active {
+        display: flex;
+    }
+
+    .bpna-hero {
+        min-height: 70vh;
+        text-align: center;
+    }
+
+    .bpna-hero-title,
+    .bpna-hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .bpna-hero-actions {
+        justify-content: center;
+    }
+}
+
 
 
     /* Específico para Sponsors [cite: 242-245] */
@@ -1445,6 +1668,18 @@ html, body {
 
 </script>
 
+<script>
+    const menuBtn = document.getElementById('bpnaMenuBtn');
+    const navLinks = document.getElementById('bpnaNavLinks');
+
+    if (menuBtn && navLinks) {
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    }
+</script>
+
+
 <div id="loginModal" class="modal-overlay">
     <div class="modal-content">
         <span class="close-modal" onclick="closeLogin()">&times;</span>
@@ -1495,6 +1730,44 @@ html, body {
 
 
 <body>
+
+    <!-- NAVBAR -->
+<header class="bpna-navbar">
+    <div class="bpna-navbar-container">
+        <a href="#inicio" class="bpna-brand">
+            <img src="./img/biblioteca.png" alt="Escudo B.P.N.A.">
+            <span>B.P.N.A.</span>
+        </a>
+
+        <button class="bpna-menu-toggle" id="bpnaMenuBtn" aria-label="Abrir menú">☰</button>
+
+        <nav>
+            <ul class="bpna-nav-links" id="bpnaNavLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#actividades">Actividades</a></li>
+                <li><a href="marketing.html">Sponsors</a></li>
+                <li><a href="#biblioteca">Biblioteca</a></li>
+                <li><a href="#section_contact_container" class="bpna-nav-cta">Asociate</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO CON FOTO FIJA -->
+<section id="inicio" class="bpna-hero">
+    <div class="bpna-hero-content">
+        <span class="bpna-hero-tag">Club Biblioteca Popular Nicolás Avellaneda</span>
+        <h1 class="bpna-hero-title">El corazón del barrio, latiendo en cada cancha</h1>
+        <p class="bpna-hero-subtitle">
+            Formación, deporte y cultura en Piñeyro. Sumate a nuestras disciplinas de Futsal, Baby Fútbol, Patín, Telas y a nuestra Biblioteca Popular.
+        </p>
+        <div class="bpna-hero-actions">
+            <a href="#section_contact_container" class="bpna-btn-primary">Quiero inscribirme</a>
+            <a href="#actividades" class="bpna-btn-secondary">Ver actividades</a>
+        </div>
+    </div>
+</section>
+
     
         <header class="styled__Header-sc-1p531bp-0 cjbqjg">
                         
