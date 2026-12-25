@@ -932,466 +932,228 @@ img {
         width: 50px !important;
     }
 }
-
-        /* =====================================================
-           FOOTER (DISEÑO FINAL SOLICITADO) [cite: 797-858]
-           ===================================================== */
-        .footer-bpna { background-color: var(--bpna-dark); color: var(--bpna-celeste); padding: 5rem 0 2rem; }
-        .footer-container { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-        
-        @media (max-width: 768px) {
-            .footer-container { grid-template-columns: 1fr; text-align: center; }
-            .footer-logo-link { justify-content: center; }
-        }
-
-        /* LOGO HOVER GLOW */
-        .footer-logo-link img { transition: 0.4s; filter: brightness(1); }
-        .footer-logo-link:hover img { filter: brightness(1.6) drop-shadow(0 0 10px var(--bpna-celeste)); }
-
-/* =====================================================
-   FIX RESPONSIVE NAVBAR + LANDING MOBILE
-   ===================================================== */
-
-/* Evita desbordes horizontales */
-html, body {
-  overflow-x: hidden;
+/* ============================================
+   FOOTER B.P.N.A.
+   ============================================ */
+.footer-bpna {
+    background-color: #121212;
+    color: #add8e6;
+    padding: 4rem 20px 2rem;
+    font-family: 'Montserrat', sans-serif;
+    border-top: 1px solid rgba(173, 216, 230, 0.15);
 }
 
-/* ---------- NAVBAR ---------- */
-
-/* Desktop */
-.styled__Hamburguer-sc-1p531bp-3 {
-  display: none;
+.footer-bpna-container {
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
-/* Mobile */
-@media (max-width: 1024px) {
+.footer-bpna-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    padding-bottom: 3rem;
+}
 
-  /* Mostrar hamburguesa */
-  .styled__Hamburguer-sc-1p531bp-3 {
-    display: flex !important;
-    cursor: pointer;
-    z-index: 2000;
-  }
-
-  /* Ocultar menú horizontal */
-  .styled__Menu-sc-xdixc-0 {
-    display: none !important;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background: #1c1c1c;
-    flex-direction: column !important;
+.footer-logo-link {
+    display: inline-flex;
     align-items: center;
-    padding: 20px 0;
-  }
-
-  /* Menú activo */
-  .styled__Menu-sc-xdixc-0.active {
-    display: flex !important;
-  }
-
-  .styled__MenuItem-sc-12nlkq4-1 {
-    width: 100%;
-    text-align: center;
-    margin: 12px 0;
-  }
+    gap: 12px;
+    text-decoration: none;
+    margin-bottom: 18px;
 }
 
-/* ---------- LANDING CENTRADA MOBILE ---------- */
-
-@media (max-width: 768px) {
-  section,
-  .styled__Container-sc-1js1vjm-0 {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-
-  h1, h2, h3, p {
-    text-align: center;
-  }
+.footer-logo-link img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    transition: all 0.35s ease;
 }
 
-/* ---------- SPONSORS ---------- */
-
-.sponsors-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+.footer-logo-link:hover img {
+    filter: brightness(1.5) drop-shadow(0 0 10px rgba(173, 216, 230, 0.8));
+    transform: scale(1.06);
 }
 
-.sponsors-grid img {
-  width: 60px;
-  opacity: 0.6;
-  transition: .3s;
+.footer-logo-link span {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
 }
 
-.sponsors-grid img:hover {
-  opacity: 1;
-  transform: scale(1.1);
+.footer-description {
+    color: #add8e6;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 18px;
 }
 
-/* ---------- BURGER ---------- */
-/* ===== BOTÓN HAMBURGUESA VISIBLE ===== */
-.mobile-burger {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 4000;
-
-  width: 44px;
-  height: 44px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  background: rgba(0,0,0,0.3);
-  border-radius: 8px;
-  border: none;
-
-  color: #ffffff;
-  cursor: pointer;
-}
-
-/* ÍCONO */
-.mobile-burger i {
-  font-size: 26px;
-  color: #ffffff;
-}
-
-
-.mobile-burger {
-  display: none;
-  cursor: pointer;
-}
-
-@media (max-width: 1024px) {
-  .mobile-burger {
+.footer-socials {
     display: flex;
     align-items: center;
-    z-index: 3000;
-  }
-
-  /* ocultamos desktop menu */
-  .styled__Menu-sc-xdixc-0 {
-    display: none !important;
-  }
+    gap: 14px;
+    margin-bottom: 20px;
 }
 
-.mobile-burger {
-  background: linear-gradient(135deg, #0056b3, #1e90ff);
-  box-shadow: 0 6px 18px rgba(0,0,0,.35);
-}
-
-
-/* ---------- MOBILE MENU ---------- */
-.mobile-menu {
-  position: fixed;
-  inset: 0;
-  background: #1c1c1c;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 24px;
-  transform: translateX(100%);
-  transition: transform .3s ease;
-  z-index: 2500;
-}
-
-.mobile-menu.active {
-  transform: translateX(0);
-}
-
-.mobile-menu a {
-  font-size: 18px;
-}
-
-/* OCULTAR MENÚ DESKTOP EN MOBILE */
-@media (max-width: 1024px) {
-  .styled__Menu-sc-xdixc-0 {
-    display: none !important;
-  }
-
-  .mobile-burger {
-    display: flex;
-    align-items: center;
-    cursor: pointer;
-    z-index: 3000;
-  }
-}
-
-/* DESKTOP */
-.mobile-burger {
-  display: none;
-}
-
-/* =========================
-   MENU MOBILE - BPNA
-========================= */
-
-/* Ocultar burger en desktop */
-.mobile-burger {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 26px;
-  cursor: pointer;
-}
-
-/* MOBILE */
-@media (max-width: 1024px) {
-
-  /* Oculta menú horizontal */
-  #main-menu {
-    display: none !important;
-  }
-
-  /* Muestra hamburguesa */
-  .mobile-burger {
-    display: flex;
+.footer-socials a {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-  }
-
+    transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-/* Overlay menu */
-.mobile-menu {
-  position: fixed;
-  inset: 0;
-  background: #1c1c1c;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 24px;
-  transform: translateX(100%);
-  transition: transform 0.3s ease;
-  z-index: 3000;
+.footer-socials a:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
 }
 
-.mobile-menu.active {
-  transform: translateX(0);
+.footer-socials img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 }
 
-.mobile-menu a {
-  color: white;
-  font-size: 20px;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-/* ===== HAMBURGUESA ANIMADA ===== */
-.mobile-burger {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 4000;
-
-  width: 44px;
-  height: 44px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-
-  background: rgba(0,0,0,0.35);
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.mobile-burger span {
-  width: 24px;
-  height: 2px;
-  background: #ffffff;
-  transition: all .3s ease;
-}
-
-/* ESTADO ABIERTO → ✕ */
-.mobile-burger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 5px);
-}
-
-.mobile-burger.active span:nth-child(2) {
-  opacity: 0;
-}
-
-.mobile-burger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -5px);
-}
-
-/* 1. BASE DEL FOOTER [cite: 254-261, 801] */
-.styled__Footer-sc-c5zqxf-0.htZpYt {
-    background-color: var(--color-dark-background) !important;
-    padding: 4rem 0 2rem 0;
-    width: 100%;
-}
-
-/* 2. CONTENEDOR DE COLUMNAS CENTRADO [cite: 802, 1358] */
-.footer-container-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
-    gap: 50px; /* Espacio entre columnas */
-    max-width: 1100px; /* Ancho máximo para evitar dispersión */
-    margin: 0 auto !important; /* CENTRADO AUTOMÁTICO */
-    padding: 1.5rem;
-}
-
-/* 3. ALINEACIÓN DE REDES SOCIALES  */
-.footer-social-icons {
-    display: flex;
-    gap: 15px;
-    margin-top: 15px;
-}
-
-.footer-social-icons img {
-    width: 30px !important;
-    height: 30px !important;
-    /*filter: brightness(0) invert(1); /* Hace los iconos blancos */
-    transition: 0.3s;
-}
-
-.footer-social-icons img:hover {
-    transform: translateY(-3px);
-    /*filter: brightness(1); /* Recupera color original al hover */
-}
-
-/* 4. RESPONSIVE: APILADO Y CENTRADO EN MÓVIL [cite: 803-806] */
-@media (max-width: 1024px) {
-    .footer-container-grid {
-        grid-template-columns: 1fr !important; /* Una sola columna */
-        text-align: center;
-        gap: 40px;
-    }
-    
-    .footer-social-icons {
-        justify-content: center; /* Centra iconos en móvil */
-    }
-    
-    .footer-column img {
-        margin: 0 auto; /* Centra logo en móvil */
-    }
-}
-/* 1. Ajuste del Contenedor Principal  */
-.footer-container-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, 1fr) !important;
-    gap: 40px !important;
-    max-width: 1200px !important;
-    margin: 0 auto !important;
-    padding: 0 25px 3rem 25px !important;
-    align-items: start;
-}
-
-/* 2. CENTRADO DE CADA COLUMNA INDIVIDUAL */
-.footer-column {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important; /* Centra horizontalmente el contenido */
-    text-align: center !important;  /* Centra el texto */
-}
-
-
-/* 4. Ajuste del Logo en el Footer [cite: 1360-1365] */
-.footer-column .styled__Logo-sc-bd6ij4-0 {
-    display: flex !important;
-    justify-content: center !important;
-    width: 100%;
-}
-/* 1. Ajuste del Contenedor Principal  */
-.footer-container-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, 1fr) !important;
-    gap: 40px !important;
-    max-width: 1200px !important;
-    margin: 0 auto !important;
-    padding: 0 25px 3rem 25px !important;
-    align-items: start;
-}
-
-/* 2. CENTRADO DE CADA COLUMNA INDIVIDUAL */
-.footer-column {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important; /* Centra horizontalmente el contenido */
-    text-align: center !important;  /* Centra el texto */
-}
-
-/* 3. Centrado de Listas y Redes Sociales [cite: 1369, 1379] */
-.footer-column ul {
-    list-style: none !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Centra los links del Mapa del Sitio */
-}
-
-.footer-social-icons {
-    display: flex !important;
-    justify-content: center !important; /* Centra los iconos de redes sociales */
-    gap: 20px !important;
-    margin-top: 15px !important;
-    width: 100%;
-    
-}
-
-/* 4. Ajuste del Logo en el Footer [cite: 1360-1365] */
-.footer-column .styled__Logo-sc-bd6ij4-0 {
-    display: flex !important;
-    justify-content: center !important;
-    width: 100%;
-}
-
-
-/* ESTILO DE LISTA DE DATOS DE CONTACTO */
 .footer-contact-info-list {
-    list-style: none !important;
-    padding: 0 !important;
+    list-style: none;
+    padding: 0;
+    margin: 0;
     display: flex;
-    margin-top: 1rem !important;
     flex-direction: column;
-    gap: 15px;
-    align-items: center; /* Centra la lista completa */
+    gap: 10px;
 }
 
 .footer-contact-info-list li {
     display: flex;
     align-items: center;
-    gap: 12px; /* Espacio entre icono y texto */
-    color: var(--color-highlight-blue); /* Celeste de tu paleta [cite: 23] */
-    font-size: 14px;
+    gap: 10px;
+    font-size: 13px;
+    color: #add8e6;
 }
 
 .footer-contact-info-list img {
-    display: flex;
-    position: relative;
-    width: 18px !important; /* Tamaño pequeño como pediste */
-    height: 18px !important;
-    /*filter: brightness(0) invert(1); /* Convierte los iconos a color blanco */
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
 }
 
 .footer-contact-info-list a {
-    color: inherit;
+    color: #add8e6;
     text-decoration: none;
-    transition: 0.3s;
 }
 
 .footer-contact-info-list a:hover {
     color: #ffffff;
 }
 
-/* Ajuste móvil para asegurar centrado total [cite: 804] */
+.footer-title {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 20px;
+}
+
+.footer-nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav-list li {
+    margin-bottom: 12px;
+}
+
+.footer-nav-list a {
+    color: #add8e6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.25s ease;
+}
+
+.footer-nav-list a:hover {
+    color: #ffffff;
+}
+
+.footer-map-wrapper {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    border: 1px solid rgba(173, 216, 230, 0.2);
+}
+
+.footer-map-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.footer-address-note {
+    color: #add8e6;
+    font-size: 13px;
+    margin: 0 0 15px;
+}
+
+.footer-cta-btn {
+    width: 100%;
+    border-radius: 50px;
+    background-color: #1e90ff;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.footer-cta-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(173, 216, 230, 0.15);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: rgba(173, 216, 230, 0.75);
+}
+
+.footer-legal-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-legal-links a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-legal-links a:hover {
+    color: #ffffff;
+}
+
 @media (max-width: 768px) {
-    .footer-contact-info-list li {
+    .footer-bpna-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+
+    .footer-logo-link,
+    .footer-socials,
+    .footer-contact-info-list li,
+    .footer-bottom {
         justify-content: center;
     }
 }
-
